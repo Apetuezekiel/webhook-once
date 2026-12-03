@@ -7,3 +7,4 @@ coverage/
 !.env.example
 .claude/
 .DS_Store
+it.json

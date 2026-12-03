@@ -48,6 +48,7 @@
 		"dist/index.d.ts",
 		"dist/index.d.cts",
 		"README.md",
+		"CHANGELOG.md",
 		"LICENSE"
 	],
 	"scripts": {
